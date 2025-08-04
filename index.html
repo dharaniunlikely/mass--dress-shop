@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dress Catalog</title>
+  <style>
+    body { font-family: sans-serif; background: #fffafc; margin: 0; }
+    header, footer { background: #e91e63; color: white; text-align: center; padding: 15px; }
+    .catalog { display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; padding: 20px; }
+    .item { background: white; padding: 10px; width: 250px; border-radius: 10px; box-shadow: 0 0 10px #ccc; text-align: center; }
+    .item img { width: 100%; height: 300px; object-fit: cover; }
+    .item button { margin-top: 10px; background: #e91e63; color: white; padding: 10px; border: none; border-radius: 5px; cursor: pointer; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>My Dress Store</h1>
+</header>
+
+<section class="catalog">
+  <div class="item">
+    <img src="https://via.placeholder.com/250x300?text=Pink+Dress">
+    <h3>Pink Floral Dress</h3>
+    <p>₹999</p>
+    <a href="order.html?item=Pink+Floral+Dress&price=999"><button>Order Now</button></a>
+  </div>
+
+  <div class="item">
+    <img src="https://via.placeholder.com/250x300?text=Black+Gown">
+    <h3>Black Gown</h3>
+    <p>₹1499</p>
+    <a href="order.html?item=Black+Gown&price=1499"><button>Order Now</button></a>
+  </div>
+</section>
+
+<footer>
+  &copy; 2025 My Dress Store
+</footer>
+
+</body>
+</html>
